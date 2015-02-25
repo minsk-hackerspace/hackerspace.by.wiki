@@ -12,7 +12,6 @@ Welcome to the hspace wiki!
 * http://hackerspace.by/contacts           - контакты
 * http://hackerspace.by/rules              - правила
 * http://hackerspace.by/spaceapi           - доступ к http://spaceapi.net/
-* http://hackerspace.by/devise             - самодельный "Device API"
 * http://hackerspace.by/events             - просмотр последних записей лога
 
 
