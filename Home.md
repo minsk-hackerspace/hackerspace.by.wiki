@@ -31,10 +31,13 @@ Welcome to the hspace wiki!
 ### Создание / регистрация нового события
 
 ### Логгирование событий
-Добавление событий через GET, а не POST пока - проще отлаживать.
-http://localhost:3000/events/add?name=device1&password=111111&event_type=light&value=on
-через curl тоже можно.
-curl http://localhost:3000/events/add\?name\=device1\&password\=111111\&event_type\=light\&value\=on
+Добавление событий через GET, а не POST пока - проще отлаживать:
+
+`http://localhost:3000/events/add?name=device1&password=111111&event_type=light&value=on`
+
+через curl тоже можно:
+
+`curl http://localhost:3000/events/add\?name\=device1\&password\=111111\&event_type\=light\&value\=on`
 
 Создается событие, либо выводится exception. Если login/pass неправильные, вернет 401 вместо 200.
 
