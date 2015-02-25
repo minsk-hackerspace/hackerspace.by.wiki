@@ -22,7 +22,7 @@ Welcome to the hspace wiki!
 Описание проекта - html или markdown.  
 
 #### SpaceAPI
-http://spaceapi.net/
+Что это такое - http://spaceapi.net/
 
 * http://hackerspace.by/spaceapi
 
