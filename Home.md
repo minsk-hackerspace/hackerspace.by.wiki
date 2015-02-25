@@ -1,5 +1,7 @@
 Welcome to the hspace wiki!
 
+Описание проекта на самом сайте: http://hackerspace.by/projects/8
+
 ## Routes
 
 * http://hackerspace.by/                   - главная страница
