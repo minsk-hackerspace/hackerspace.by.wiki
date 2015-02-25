@@ -2,22 +2,34 @@ Welcome to the hspace wiki!
 
 Описание проекта на самом сайте: http://hackerspace.by/projects/8
 
-## Routes
+### Интерфейс сайта
 
+##### Статические страницы:
 * http://hackerspace.by/                   - главная страница
-* http://hackerspace.by/users/sign_in      - форма входа
-* http://hackerspace.by/projects           - список проектов
-* http://hackerspace.by/projects/[0-9]+    - страница конкретного проекта
 * http://hackerspace.by/calendar           - календарь
 * http://hackerspace.by/contacts           - контакты
 * http://hackerspace.by/rules              - правила
-* http://hackerspace.by/spaceapi           - доступ к http://spaceapi.net/
-* http://hackerspace.by/events             - просмотр последних записей лога
+
+##### Юзеры и проекты:
+* http://hackerspace.by/users/sign_in      - форма входа
+* http://hackerspace.by/projects           - список проектов
+* http://hackerspace.by/projects/[0-9]+    - страница конкретного проекта
+Юзеры могут логиниться в систему и создавать/редактировать описание проектов.
+Проекты могут быть public - тогда их может редактировать любой авторизованный юзер.
+Или не public - тогда его может редактировать только создатель.
+Статус проекта - произвольная строка.
+Описание проекта - html или markdown.
+
+##### SpaceAPI
+http://spaceapi.net/
+
+* http://hackerspace.by/spaceapi
 
 
-## Device API
+##### Device API
 
-### Общая идея
+
+###### Общая идея
 Решение двух видов задач:
 
 1. Сбор, хранение и предоставление данных генерируемых устройствами внутри хакерспейса. Устройство - клиент, сайт - сервер.
@@ -25,11 +37,11 @@ Welcome to the hspace wiki!
 
 На данный момент реализован первый вариант (Устройство - клиент, сайт - сервер).
 
-### Создание / регистрация нового устройства
+###### Создание / регистрация нового устройства
 
-### Создание / регистрация нового события
+###### Создание / регистрация нового события
 
-### Логгирование событий
+###### Логгирование событий
 Добавление событий через GET, а не POST пока - проще отлаживать:
 
 `http://localhost:3000/events/add?name=device1&password=111111&event_type=light&value=on`
@@ -40,8 +52,7 @@ Welcome to the hspace wiki!
 
 Создается событие, либо выводится exception. Если login/pass неправильные, вернет 401 вместо 200.
 
-### Получение данных о событиях (чтение логов)
-http://hackerspace.by/events
+###### Получение данных о событиях (чтение логов)
 
+* http://hackerspace.by/events             - просмотр последних записей лога
 
-## SpaceApi
