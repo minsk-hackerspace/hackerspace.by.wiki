@@ -26,7 +26,7 @@ Welcome to the hspace wiki!
 
 * http://hackerspace.by/spaceapi
 
-#### JSON API
+#### Projects API (JSON)
 
 * http://hackerspace.by/projects.json - список всех проектов
 * http://hackerspace.by/projects/[0-9]+.json - информация об конкретном проекте
