@@ -26,6 +26,11 @@ Welcome to the hspace wiki!
 
 * http://hackerspace.by/spaceapi
 
+#### JSON API
+
+* http://hackerspace.by/projects.json - список всех проектов
+* http://hackerspace.by/projects/[0-9]+.json - информация об конкретном проекте
+
 
 #### Device API
 
@@ -58,4 +63,5 @@ Welcome to the hspace wiki!
 ##### Получение данных о событиях (чтение логов)
 
 * http://hackerspace.by/events             - просмотр последних записей лога
+* http://hackerspace.by/events.csv             - все записи лога
 
