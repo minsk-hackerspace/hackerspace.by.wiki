@@ -25,7 +25,8 @@ Welcome to the hspace wiki!
 
 ***
 #### SpaceAPI
-Что это такое - http://spaceapi.net/
+Целью SpaceAPI является определение единой спецификации для хакерспейсов которая может быть использована, чтобы предоставлять информацию веб-приложениям или любым другим приложениям.
+http://spaceapi.net/
 
 * http://hackerspace.by/spaceapi
 
