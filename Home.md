@@ -4,12 +4,14 @@ Welcome to the hspace wiki!
 
 ### Интерфейс сайта
 
+***
 #### Статические страницы:
 * http://hackerspace.by/                   - главная страница
 * http://hackerspace.by/calendar           - календарь
 * http://hackerspace.by/contacts           - контакты
 * http://hackerspace.by/rules              - правила
 
+***
 #### Юзеры и проекты:
 * http://hackerspace.by/users/sign_in      - форма входа
 * http://hackerspace.by/projects           - список проектов
@@ -21,17 +23,20 @@ Welcome to the hspace wiki!
 Статус проекта - произвольная строка.  
 Описание проекта - html или markdown.  
 
+***
 #### SpaceAPI
 Что это такое - http://spaceapi.net/
 
 * http://hackerspace.by/spaceapi
 
+***
 #### Projects API (JSON)
 
 * http://hackerspace.by/projects.json - список всех проектов
 * http://hackerspace.by/projects/[0-9]+.json - информация об конкретном проекте
 
 
+***
 #### Device API
 
 
