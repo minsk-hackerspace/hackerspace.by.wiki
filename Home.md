@@ -69,4 +69,8 @@ Welcome to the hspace wiki!
 
 * http://hackerspace.by/events             - просмотр последних записей лога
 * http://hackerspace.by/events.csv             - все записи лога
+* http://hackerspace.by/devices/[0-9]+ - просмотр последних событий конкретного устройства в folded формате (будет отображаться только смена состояний).
 
+данные можно получить в альтернативных форматах:
+* http://hackerspace.by/devices/[0-9]+.json
+* http://hackerspace.by/devices/[0-9]+.csv
