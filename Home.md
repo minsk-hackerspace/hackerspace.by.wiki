@@ -56,7 +56,7 @@ Welcome to the hspace wiki!
 
 ##### Логгирование событий
 
-* http://hackerspace.by/events/add             - добавление записи в лог
+* hackerspace.by/events/add             - добавление записи в лог
 
 Добавление событий через GET:  
 `http://localhost:3000/events/add?name=device1&password=111111&event_type=light&value=on`  
@@ -67,10 +67,10 @@ Welcome to the hspace wiki!
 
 ##### Получение данных о событиях (чтение логов)
 
-* http://hackerspace.by/events             - просмотр последних записей лога
-* http://hackerspace.by/events.csv             - все записи лога
-* http://hackerspace.by/devices/[0-9]+ - просмотр последних событий конкретного устройства в folded формате (будет отображаться только смена состояний).
+* hackerspace.by/events             - просмотр последних записей лога
+* hackerspace.by/events.csv             - все записи лога
+* hackerspace.by/devices/[0-9]+ - просмотр последних событий конкретного устройства в folded формате (будет отображаться только смена состояний).
 
 данные можно получить в альтернативных форматах:
-* http://hackerspace.by/devices/[0-9]+.json
-* http://hackerspace.by/devices/[0-9]+.csv
+* hackerspace.by/devices/[0-9]+.json
+* hackerspace.by/devices/[0-9]+.csv
