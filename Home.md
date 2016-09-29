@@ -7,4 +7,4 @@
 * [Вопросы по разработке сайта](https://github.com/minsk-hackerspace/hsWEB/wiki/Site-development)
 
 
-Можно создать [новую](https://github.com/minsk-hackerspace/hsWEB/wiki/_new) страницу.
+Можно создать [новую](https://github.com/minsk-hackerspace/hsWEB/wiki/_new) страницу или [отредактировать](https://github.com/minsk-hackerspace/hsWEB/wiki/Home/_edit) эту.
