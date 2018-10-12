@@ -53,11 +53,11 @@ Welcome to the hspace wiki!
 * http://hackerspace.by/spaceapi
 
 ***
-#### Projects API (JSON)
+#### JSON API
 
 * http://hackerspace.by/projects.json - список всех проектов
 * http://hackerspace.by/projects/[0-9]+.json - информация об конкретном проекте
-
+* http://hackerspace.by/hackers.json - список всех участников (доступно залогиненым пользователям, также доступно в csv)
 
 ***
 #### Device API
